@@ -1,0 +1,54 @@
+{
+ "Home": {
+  "ttfb_ms": 74,
+  "html_kb": 10.3,
+  "css_files": 10,
+  "css_kb": 19.5,
+  "inline_css_kb": 0.9,
+  "js_files": 6,
+  "js_kb": 222.8,
+  "render_blocking": 10,
+  "requests": 33,
+  "external_hosts": [],
+  "cache": "max-age=3, must-revalidate"
+ },
+ "Courses": {
+  "ttfb_ms": 69,
+  "html_kb": 5.2,
+  "css_files": 6,
+  "css_kb": 15.1,
+  "inline_css_kb": 0.9,
+  "js_files": 0,
+  "js_kb": 0.0,
+  "render_blocking": 6,
+  "requests": 15,
+  "external_hosts": [],
+  "cache": "max-age=3, must-revalidate"
+ },
+ "Course": {
+  "ttfb_ms": 55,
+  "html_kb": 6.0,
+  "css_files": 6,
+  "css_kb": 15.1,
+  "inline_css_kb": 0.9,
+  "js_files": 1,
+  "js_kb": 0.6,
+  "render_blocking": 6,
+  "requests": 11,
+  "external_hosts": [],
+  "cache": "max-age=3, must-revalidate"
+ },
+ "Contact": {
+  "ttfb_ms": 105,
+  "html_kb": 8.1,
+  "css_files": 11,
+  "css_kb": 17.1,
+  "inline_css_kb": 0.9,
+  "js_files": 5,
+  "js_kb": 222.2,
+  "render_blocking": 11,
+  "requests": 19,
+  "external_hosts": [],
+  "cache": "max-age=3, must-revalidate"
+ }
+}

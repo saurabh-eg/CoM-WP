@@ -1,0 +1,62 @@
+{
+ "Home": {
+  "ttfb_ms": 3137,
+  "html_kb": 14.7,
+  "css_files": 17,
+  "css_kb": 41.4,
+  "inline_css_kb": 13.5,
+  "js_files": 14,
+  "js_kb": 280.5,
+  "render_blocking": 18,
+  "requests": 48,
+  "external_hosts": [
+   "fonts.googleapis.com"
+  ],
+  "cache": "-"
+ },
+ "Courses": {
+  "ttfb_ms": 2887,
+  "html_kb": 9.7,
+  "css_files": 14,
+  "css_kb": 56.1,
+  "inline_css_kb": 13.5,
+  "js_files": 9,
+  "js_kb": 143.2,
+  "render_blocking": 15,
+  "requests": 32,
+  "external_hosts": [
+   "fonts.googleapis.com"
+  ],
+  "cache": "-"
+ },
+ "Course": {
+  "ttfb_ms": 3043,
+  "html_kb": 10.4,
+  "css_files": 14,
+  "css_kb": 56.1,
+  "inline_css_kb": 13.5,
+  "js_files": 10,
+  "js_kb": 143.7,
+  "render_blocking": 15,
+  "requests": 28,
+  "external_hosts": [
+   "fonts.googleapis.com"
+  ],
+  "cache": "-"
+ },
+ "Contact": {
+  "ttfb_ms": 2955,
+  "html_kb": 12.4,
+  "css_files": 18,
+  "css_kb": 39.0,
+  "inline_css_kb": 13.5,
+  "js_files": 13,
+  "js_kb": 279.9,
+  "render_blocking": 19,
+  "requests": 34,
+  "external_hosts": [
+   "fonts.googleapis.com"
+  ],
+  "cache": "-"
+ }
+}
