@@ -1,0 +1,1397 @@
+{
+ "offerings": [
+  {
+   "id": "cmx22i1hm00014slt3i2j42p4",
+   "kind": "BATCH",
+   "title": "Class 12 + JEE Full Batch",
+   "subtitle": "Calculus from the basics to JEE level, chapter by chapter",
+   "description": "Recorded lectures by Sanjeet Sir on Inverse Trigonometry, Differentiation, Mean Value Theorems, Application of Derivatives and Integration.",
+   "classLevel": "C12",
+   "targetExam": "MAIN",
+   "medium": "ENGLISH",
+   "pricePaise": 700000,
+   "mrpPaise": null,
+   "startsAt": null,
+   "validUntil": "2028-05-30T18:30:00.000Z",
+   "validityDays": null,
+   "highlights": [
+    "30 recorded lectures, 15.8 hours in all",
+    "5 chapters, in teaching order",
+    "First lecture of every chapter is free to watch"
+   ]
+  },
+  {
+   "id": "cmx1r1nwa0001zglt35d8dcn5",
+   "kind": "BATCH",
+   "title": "Class 12 + JEE Full Batch",
+   "subtitle": "Calculus from the basics to JEE level, chapter by chapter",
+   "description": "Recorded lectures by Sanjeet Sir on Inverse Trigonometry, Differentiation, Mean Value Theorems, Application of Derivatives and Integration.",
+   "classLevel": "C12",
+   "targetExam": "MAIN",
+   "medium": "BILINGUAL",
+   "pricePaise": 700000,
+   "mrpPaise": null,
+   "startsAt": null,
+   "validUntil": "2028-05-30T18:30:00.000Z",
+   "validityDays": null,
+   "highlights": [
+    "30 recorded lectures, 15.8 hours in all",
+    "5 chapters, in teaching order",
+    "First lecture of every chapter is free to watch"
+   ]
+  },
+  {
+   "id": "cmx22h3vc00004sltycud2yh2",
+   "kind": "BATCH",
+   "title": "Class 12 + JEE Full Batch",
+   "subtitle": "Calculus from the basics to JEE level, chapter by chapter",
+   "description": "Recorded lectures by Sanjeet Sir on Inverse Trigonometry, Differentiation, Mean Value Theorems, Application of Derivatives and Integration.",
+   "classLevel": "C12",
+   "targetExam": "MAIN",
+   "medium": "HINDI",
+   "pricePaise": 700000,
+   "mrpPaise": null,
+   "startsAt": null,
+   "validUntil": "2028-05-30T18:30:00.000Z",
+   "validityDays": null,
+   "highlights": [
+    "30 recorded lectures, 15.8 hours in all",
+    "5 chapters, in teaching order",
+    "First lecture of every chapter is free to watch"
+   ]
+  },
+  {
+   "id": "cmx22iyxn00034sltpazeo5oc",
+   "kind": "COURSE",
+   "title": "Application of Derivatives",
+   "subtitle": "Rate of change, tangent and normal, maxima and minima",
+   "description": null,
+   "classLevel": "C12",
+   "targetExam": "MAIN",
+   "medium": "BILINGUAL",
+   "pricePaise": 59900,
+   "mrpPaise": null,
+   "startsAt": null,
+   "validUntil": null,
+   "validityDays": 365,
+   "highlights": [
+    "11 recorded lectures, 5.8 hours in all",
+    "2 chapters, in teaching order",
+    "First lecture of every chapter is free to watch"
+   ]
+  },
+  {
+   "id": "cmx22irab00024sltm066hmti",
+   "kind": "COURSE",
+   "title": "Differentiation",
+   "subtitle": "Implicit, logarithmic, parametric and second order",
+   "description": null,
+   "classLevel": "C12",
+   "targetExam": "MAIN",
+   "medium": "BILINGUAL",
+   "pricePaise": 59900,
+   "mrpPaise": null,
+   "startsAt": null,
+   "validUntil": null,
+   "validityDays": 365,
+   "highlights": [
+    "7 recorded lectures, 3.9 hours in all",
+    "Lectures in teaching order",
+    "First lecture of every chapter is free to watch"
+   ]
+  },
+  {
+   "id": "cmx22j9uf00044slt4fct1x37",
+   "kind": "COURSE",
+   "title": "Integration",
+   "subtitle": "Substitution, transformation and by parts",
+   "description": null,
+   "classLevel": "C12",
+   "targetExam": "MAIN",
+   "medium": "BILINGUAL",
+   "pricePaise": 59900,
+   "mrpPaise": null,
+   "startsAt": null,
+   "validUntil": null,
+   "validityDays": 365,
+   "highlights": [
+    "10 recorded lectures, 4.4 hours in all",
+    "Lectures in teaching order",
+    "First lecture of every chapter is free to watch"
+   ]
+  },
+  {
+   "id": "cmx1r1mbt0000zglt7v5omeua",
+   "kind": "COURSE",
+   "title": "Inverse Trigonometry",
+   "subtitle": "Principal values, graphs and properties in two long lectures",
+   "description": null,
+   "classLevel": "C12",
+   "targetExam": "MAIN",
+   "medium": "BILINGUAL",
+   "pricePaise": 59900,
+   "mrpPaise": null,
+   "startsAt": null,
+   "validUntil": null,
+   "validityDays": 365,
+   "highlights": [
+    "2 recorded lectures, 1.8 hours in all",
+    "Lectures in teaching order",
+    "First lecture of every chapter is free to watch"
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "offeringId": "cmx1r1mbt0000zglt7v5omeua",
+   "title": "Inverse Trigonometric Functions",
+   "order": 1,
+   "lectures": "2",
+   "notes": "0",
+   "dpps": "0"
+  },
+  {
+   "offeringId": "cmx1r1nwa0001zglt35d8dcn5",
+   "title": "Inverse Trigonometric Functions",
+   "order": 1,
+   "lectures": "2",
+   "notes": "0",
+   "dpps": "0"
+  },
+  {
+   "offeringId": "cmx1r1nwa0001zglt35d8dcn5",
+   "title": "Differentiation",
+   "order": 2,
+   "lectures": "7",
+   "notes": "0",
+   "dpps": "0"
+  },
+  {
+   "offeringId": "cmx1r1nwa0001zglt35d8dcn5",
+   "title": "Mean Value Theorems",
+   "order": 3,
+   "lectures": "2",
+   "notes": "0",
+   "dpps": "0"
+  },
+  {
+   "offeringId": "cmx1r1nwa0001zglt35d8dcn5",
+   "title": "Application of Derivatives",
+   "order": 4,
+   "lectures": "9",
+   "notes": "0",
+   "dpps": "0"
+  },
+  {
+   "offeringId": "cmx1r1nwa0001zglt35d8dcn5",
+   "title": "Integration",
+   "order": 5,
+   "lectures": "10",
+   "notes": "0",
+   "dpps": "0"
+  },
+  {
+   "offeringId": "cmx22h3vc00004sltycud2yh2",
+   "title": "Inverse Trigonometric Functions",
+   "order": 1,
+   "lectures": "2",
+   "notes": "0",
+   "dpps": "0"
+  },
+  {
+   "offeringId": "cmx22h3vc00004sltycud2yh2",
+   "title": "Differentiation",
+   "order": 2,
+   "lectures": "7",
+   "notes": "0",
+   "dpps": "0"
+  },
+  {
+   "offeringId": "cmx22h3vc00004sltycud2yh2",
+   "title": "Mean Value Theorems",
+   "order": 3,
+   "lectures": "2",
+   "notes": "0",
+   "dpps": "0"
+  },
+  {
+   "offeringId": "cmx22h3vc00004sltycud2yh2",
+   "title": "Application of Derivatives",
+   "order": 4,
+   "lectures": "9",
+   "notes": "0",
+   "dpps": "0"
+  },
+  {
+   "offeringId": "cmx22h3vc00004sltycud2yh2",
+   "title": "Integration",
+   "order": 5,
+   "lectures": "10",
+   "notes": "0",
+   "dpps": "0"
+  },
+  {
+   "offeringId": "cmx22i1hm00014slt3i2j42p4",
+   "title": "Inverse Trigonometric Functions",
+   "order": 1,
+   "lectures": "2",
+   "notes": "0",
+   "dpps": "0"
+  },
+  {
+   "offeringId": "cmx22i1hm00014slt3i2j42p4",
+   "title": "Differentiation",
+   "order": 2,
+   "lectures": "7",
+   "notes": "0",
+   "dpps": "0"
+  },
+  {
+   "offeringId": "cmx22i1hm00014slt3i2j42p4",
+   "title": "Mean Value Theorems",
+   "order": 3,
+   "lectures": "2",
+   "notes": "0",
+   "dpps": "0"
+  },
+  {
+   "offeringId": "cmx22i1hm00014slt3i2j42p4",
+   "title": "Application of Derivatives",
+   "order": 4,
+   "lectures": "9",
+   "notes": "0",
+   "dpps": "0"
+  },
+  {
+   "offeringId": "cmx22i1hm00014slt3i2j42p4",
+   "title": "Integration",
+   "order": 5,
+   "lectures": "10",
+   "notes": "0",
+   "dpps": "0"
+  },
+  {
+   "offeringId": "cmx22irab00024sltm066hmti",
+   "title": "Differentiation",
+   "order": 1,
+   "lectures": "7",
+   "notes": "0",
+   "dpps": "0"
+  },
+  {
+   "offeringId": "cmx22iyxn00034sltpazeo5oc",
+   "title": "Mean Value Theorems",
+   "order": 1,
+   "lectures": "2",
+   "notes": "0",
+   "dpps": "0"
+  },
+  {
+   "offeringId": "cmx22iyxn00034sltpazeo5oc",
+   "title": "Application of Derivatives",
+   "order": 2,
+   "lectures": "9",
+   "notes": "0",
+   "dpps": "0"
+  },
+  {
+   "offeringId": "cmx22j9uf00044slt4fct1x37",
+   "title": "Integration",
+   "order": 1,
+   "lectures": "10",
+   "notes": "0",
+   "dpps": "0"
+  }
+ ],
+ "lessons": [
+  {
+   "offeringId": "cmx1r1mbt0000zglt7v5omeua",
+   "section": "Inverse Trigonometric Functions",
+   "title": "Inverse trigonometric functions, Lecture 1",
+   "kind": "LECTURE",
+   "youtubeId": "wblagDi-2vU",
+   "durationMin": 52,
+   "isFree": true
+  },
+  {
+   "offeringId": "cmx1r1mbt0000zglt7v5omeua",
+   "section": "Inverse Trigonometric Functions",
+   "title": "Inverse trigonometric functions, Lecture 2",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 55,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx1r1nwa0001zglt35d8dcn5",
+   "section": "Inverse Trigonometric Functions",
+   "title": "Inverse trigonometric functions, Lecture 1",
+   "kind": "LECTURE",
+   "youtubeId": "wblagDi-2vU",
+   "durationMin": 52,
+   "isFree": true
+  },
+  {
+   "offeringId": "cmx1r1nwa0001zglt35d8dcn5",
+   "section": "Inverse Trigonometric Functions",
+   "title": "Inverse trigonometric functions, Lecture 2",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 55,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx1r1nwa0001zglt35d8dcn5",
+   "section": "Differentiation",
+   "title": "Differentiation of inverse trigonometric functions, Lecture 2",
+   "kind": "LECTURE",
+   "youtubeId": "GB7LxWV5wUw",
+   "durationMin": 30,
+   "isFree": true
+  },
+  {
+   "offeringId": "cmx1r1nwa0001zglt35d8dcn5",
+   "section": "Differentiation",
+   "title": "Differentiation of implicit functions, Lecture 1",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 44,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx1r1nwa0001zglt35d8dcn5",
+   "section": "Differentiation",
+   "title": "Differentiation of implicit functions, Lecture 2",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 32,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx1r1nwa0001zglt35d8dcn5",
+   "section": "Differentiation",
+   "title": "Differentiation of exponential and logarithmic functions, Lecture 1",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 29,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx1r1nwa0001zglt35d8dcn5",
+   "section": "Differentiation",
+   "title": "Differentiation of exponential and logarithmic functions, Lecture 2",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 37,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx1r1nwa0001zglt35d8dcn5",
+   "section": "Differentiation",
+   "title": "Differentiation of parametric equations",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 31,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx1r1nwa0001zglt35d8dcn5",
+   "section": "Differentiation",
+   "title": "Second order derivatives, Lecture 1",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 29,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx1r1nwa0001zglt35d8dcn5",
+   "section": "Mean Value Theorems",
+   "title": "Rolle's theorem",
+   "kind": "LECTURE",
+   "youtubeId": "WGHraUnocUo",
+   "durationMin": 28,
+   "isFree": true
+  },
+  {
+   "offeringId": "cmx1r1nwa0001zglt35d8dcn5",
+   "section": "Mean Value Theorems",
+   "title": "Lagrange mean value theorem (LMVT)",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 15,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx1r1nwa0001zglt35d8dcn5",
+   "section": "Application of Derivatives",
+   "title": "Rate of change of quantities, Lecture 1",
+   "kind": "LECTURE",
+   "youtubeId": "RxXwu-LEY78",
+   "durationMin": 43,
+   "isFree": true
+  },
+  {
+   "offeringId": "cmx1r1nwa0001zglt35d8dcn5",
+   "section": "Application of Derivatives",
+   "title": "Rate of change of quantities, Lecture 2",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 35,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx1r1nwa0001zglt35d8dcn5",
+   "section": "Application of Derivatives",
+   "title": "Increasing and decreasing functions",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 23,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx1r1nwa0001zglt35d8dcn5",
+   "section": "Application of Derivatives",
+   "title": "Tangent and normal, Lecture 1",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 42,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx1r1nwa0001zglt35d8dcn5",
+   "section": "Application of Derivatives",
+   "title": "Tangent and normal, Lecture 2",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 56,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx1r1nwa0001zglt35d8dcn5",
+   "section": "Application of Derivatives",
+   "title": "Approximation",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 29,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx1r1nwa0001zglt35d8dcn5",
+   "section": "Application of Derivatives",
+   "title": "Maxima and minima, Lecture 1",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 33,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx1r1nwa0001zglt35d8dcn5",
+   "section": "Application of Derivatives",
+   "title": "Maxima and minima, Lecture 2",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 29,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx1r1nwa0001zglt35d8dcn5",
+   "section": "Application of Derivatives",
+   "title": "Maxima and minima, Lecture 3",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 15,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx1r1nwa0001zglt35d8dcn5",
+   "section": "Integration",
+   "title": "Introduction to integration, Lecture 1",
+   "kind": "LECTURE",
+   "youtubeId": "HzAgb3pzW8Y",
+   "durationMin": 51,
+   "isFree": true
+  },
+  {
+   "offeringId": "cmx1r1nwa0001zglt35d8dcn5",
+   "section": "Integration",
+   "title": "Integration by transformation",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 41,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx1r1nwa0001zglt35d8dcn5",
+   "section": "Integration",
+   "title": "Integration by substitution, Lecture 1",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 26,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx1r1nwa0001zglt35d8dcn5",
+   "section": "Integration",
+   "title": "Integration by substitution, Lecture 2",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 26,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx1r1nwa0001zglt35d8dcn5",
+   "section": "Integration",
+   "title": "Integration by substitution, Lecture 3",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 27,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx1r1nwa0001zglt35d8dcn5",
+   "section": "Integration",
+   "title": "Integration by substitution, Lecture 4",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 29,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx1r1nwa0001zglt35d8dcn5",
+   "section": "Integration",
+   "title": "Integration by substitution, Lecture 5",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 10,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx1r1nwa0001zglt35d8dcn5",
+   "section": "Integration",
+   "title": "Integration by substitution, Lecture 6",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 15,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx1r1nwa0001zglt35d8dcn5",
+   "section": "Integration",
+   "title": "Integration by substitution, Lecture 7",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 24,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx1r1nwa0001zglt35d8dcn5",
+   "section": "Integration",
+   "title": "Integration by parts, Lecture 1",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 14,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22h3vc00004sltycud2yh2",
+   "section": "Inverse Trigonometric Functions",
+   "title": "Inverse trigonometric functions, Lecture 1",
+   "kind": "LECTURE",
+   "youtubeId": "wblagDi-2vU",
+   "durationMin": 52,
+   "isFree": true
+  },
+  {
+   "offeringId": "cmx22h3vc00004sltycud2yh2",
+   "section": "Inverse Trigonometric Functions",
+   "title": "Inverse trigonometric functions, Lecture 2",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 55,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22h3vc00004sltycud2yh2",
+   "section": "Differentiation",
+   "title": "Differentiation of inverse trigonometric functions, Lecture 2",
+   "kind": "LECTURE",
+   "youtubeId": "GB7LxWV5wUw",
+   "durationMin": 30,
+   "isFree": true
+  },
+  {
+   "offeringId": "cmx22h3vc00004sltycud2yh2",
+   "section": "Differentiation",
+   "title": "Differentiation of implicit functions, Lecture 1",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 44,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22h3vc00004sltycud2yh2",
+   "section": "Differentiation",
+   "title": "Differentiation of implicit functions, Lecture 2",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 32,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22h3vc00004sltycud2yh2",
+   "section": "Differentiation",
+   "title": "Differentiation of exponential and logarithmic functions, Lecture 1",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 29,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22h3vc00004sltycud2yh2",
+   "section": "Differentiation",
+   "title": "Differentiation of exponential and logarithmic functions, Lecture 2",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 37,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22h3vc00004sltycud2yh2",
+   "section": "Differentiation",
+   "title": "Differentiation of parametric equations",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 31,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22h3vc00004sltycud2yh2",
+   "section": "Differentiation",
+   "title": "Second order derivatives, Lecture 1",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 29,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22h3vc00004sltycud2yh2",
+   "section": "Mean Value Theorems",
+   "title": "Rolle's theorem",
+   "kind": "LECTURE",
+   "youtubeId": "WGHraUnocUo",
+   "durationMin": 28,
+   "isFree": true
+  },
+  {
+   "offeringId": "cmx22h3vc00004sltycud2yh2",
+   "section": "Mean Value Theorems",
+   "title": "Lagrange mean value theorem (LMVT)",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 15,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22h3vc00004sltycud2yh2",
+   "section": "Application of Derivatives",
+   "title": "Rate of change of quantities, Lecture 1",
+   "kind": "LECTURE",
+   "youtubeId": "RxXwu-LEY78",
+   "durationMin": 43,
+   "isFree": true
+  },
+  {
+   "offeringId": "cmx22h3vc00004sltycud2yh2",
+   "section": "Application of Derivatives",
+   "title": "Rate of change of quantities, Lecture 2",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 35,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22h3vc00004sltycud2yh2",
+   "section": "Application of Derivatives",
+   "title": "Increasing and decreasing functions",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 23,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22h3vc00004sltycud2yh2",
+   "section": "Application of Derivatives",
+   "title": "Tangent and normal, Lecture 1",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 42,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22h3vc00004sltycud2yh2",
+   "section": "Application of Derivatives",
+   "title": "Tangent and normal, Lecture 2",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 56,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22h3vc00004sltycud2yh2",
+   "section": "Application of Derivatives",
+   "title": "Approximation",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 29,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22h3vc00004sltycud2yh2",
+   "section": "Application of Derivatives",
+   "title": "Maxima and minima, Lecture 1",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 33,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22h3vc00004sltycud2yh2",
+   "section": "Application of Derivatives",
+   "title": "Maxima and minima, Lecture 2",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 29,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22h3vc00004sltycud2yh2",
+   "section": "Application of Derivatives",
+   "title": "Maxima and minima, Lecture 3",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 15,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22h3vc00004sltycud2yh2",
+   "section": "Integration",
+   "title": "Introduction to integration, Lecture 1",
+   "kind": "LECTURE",
+   "youtubeId": "HzAgb3pzW8Y",
+   "durationMin": 51,
+   "isFree": true
+  },
+  {
+   "offeringId": "cmx22h3vc00004sltycud2yh2",
+   "section": "Integration",
+   "title": "Integration by transformation",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 41,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22h3vc00004sltycud2yh2",
+   "section": "Integration",
+   "title": "Integration by substitution, Lecture 1",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 26,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22h3vc00004sltycud2yh2",
+   "section": "Integration",
+   "title": "Integration by substitution, Lecture 2",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 26,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22h3vc00004sltycud2yh2",
+   "section": "Integration",
+   "title": "Integration by substitution, Lecture 3",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 27,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22h3vc00004sltycud2yh2",
+   "section": "Integration",
+   "title": "Integration by substitution, Lecture 4",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 29,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22h3vc00004sltycud2yh2",
+   "section": "Integration",
+   "title": "Integration by substitution, Lecture 5",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 10,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22h3vc00004sltycud2yh2",
+   "section": "Integration",
+   "title": "Integration by substitution, Lecture 6",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 15,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22h3vc00004sltycud2yh2",
+   "section": "Integration",
+   "title": "Integration by substitution, Lecture 7",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 24,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22h3vc00004sltycud2yh2",
+   "section": "Integration",
+   "title": "Integration by parts, Lecture 1",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 14,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22i1hm00014slt3i2j42p4",
+   "section": "Inverse Trigonometric Functions",
+   "title": "Inverse trigonometric functions, Lecture 1",
+   "kind": "LECTURE",
+   "youtubeId": "wblagDi-2vU",
+   "durationMin": 52,
+   "isFree": true
+  },
+  {
+   "offeringId": "cmx22i1hm00014slt3i2j42p4",
+   "section": "Inverse Trigonometric Functions",
+   "title": "Inverse trigonometric functions, Lecture 2",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 55,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22i1hm00014slt3i2j42p4",
+   "section": "Differentiation",
+   "title": "Differentiation of inverse trigonometric functions, Lecture 2",
+   "kind": "LECTURE",
+   "youtubeId": "GB7LxWV5wUw",
+   "durationMin": 30,
+   "isFree": true
+  },
+  {
+   "offeringId": "cmx22i1hm00014slt3i2j42p4",
+   "section": "Differentiation",
+   "title": "Differentiation of implicit functions, Lecture 1",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 44,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22i1hm00014slt3i2j42p4",
+   "section": "Differentiation",
+   "title": "Differentiation of implicit functions, Lecture 2",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 32,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22i1hm00014slt3i2j42p4",
+   "section": "Differentiation",
+   "title": "Differentiation of exponential and logarithmic functions, Lecture 1",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 29,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22i1hm00014slt3i2j42p4",
+   "section": "Differentiation",
+   "title": "Differentiation of exponential and logarithmic functions, Lecture 2",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 37,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22i1hm00014slt3i2j42p4",
+   "section": "Differentiation",
+   "title": "Differentiation of parametric equations",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 31,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22i1hm00014slt3i2j42p4",
+   "section": "Differentiation",
+   "title": "Second order derivatives, Lecture 1",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 29,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22i1hm00014slt3i2j42p4",
+   "section": "Mean Value Theorems",
+   "title": "Rolle's theorem",
+   "kind": "LECTURE",
+   "youtubeId": "WGHraUnocUo",
+   "durationMin": 28,
+   "isFree": true
+  },
+  {
+   "offeringId": "cmx22i1hm00014slt3i2j42p4",
+   "section": "Mean Value Theorems",
+   "title": "Lagrange mean value theorem (LMVT)",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 15,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22i1hm00014slt3i2j42p4",
+   "section": "Application of Derivatives",
+   "title": "Rate of change of quantities, Lecture 1",
+   "kind": "LECTURE",
+   "youtubeId": "RxXwu-LEY78",
+   "durationMin": 43,
+   "isFree": true
+  },
+  {
+   "offeringId": "cmx22i1hm00014slt3i2j42p4",
+   "section": "Application of Derivatives",
+   "title": "Rate of change of quantities, Lecture 2",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 35,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22i1hm00014slt3i2j42p4",
+   "section": "Application of Derivatives",
+   "title": "Increasing and decreasing functions",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 23,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22i1hm00014slt3i2j42p4",
+   "section": "Application of Derivatives",
+   "title": "Tangent and normal, Lecture 1",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 42,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22i1hm00014slt3i2j42p4",
+   "section": "Application of Derivatives",
+   "title": "Tangent and normal, Lecture 2",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 56,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22i1hm00014slt3i2j42p4",
+   "section": "Application of Derivatives",
+   "title": "Approximation",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 29,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22i1hm00014slt3i2j42p4",
+   "section": "Application of Derivatives",
+   "title": "Maxima and minima, Lecture 1",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 33,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22i1hm00014slt3i2j42p4",
+   "section": "Application of Derivatives",
+   "title": "Maxima and minima, Lecture 2",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 29,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22i1hm00014slt3i2j42p4",
+   "section": "Application of Derivatives",
+   "title": "Maxima and minima, Lecture 3",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 15,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22i1hm00014slt3i2j42p4",
+   "section": "Integration",
+   "title": "Introduction to integration, Lecture 1",
+   "kind": "LECTURE",
+   "youtubeId": "HzAgb3pzW8Y",
+   "durationMin": 51,
+   "isFree": true
+  },
+  {
+   "offeringId": "cmx22i1hm00014slt3i2j42p4",
+   "section": "Integration",
+   "title": "Integration by transformation",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 41,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22i1hm00014slt3i2j42p4",
+   "section": "Integration",
+   "title": "Integration by substitution, Lecture 1",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 26,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22i1hm00014slt3i2j42p4",
+   "section": "Integration",
+   "title": "Integration by substitution, Lecture 2",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 26,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22i1hm00014slt3i2j42p4",
+   "section": "Integration",
+   "title": "Integration by substitution, Lecture 3",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 27,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22i1hm00014slt3i2j42p4",
+   "section": "Integration",
+   "title": "Integration by substitution, Lecture 4",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 29,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22i1hm00014slt3i2j42p4",
+   "section": "Integration",
+   "title": "Integration by substitution, Lecture 5",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 10,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22i1hm00014slt3i2j42p4",
+   "section": "Integration",
+   "title": "Integration by substitution, Lecture 6",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 15,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22i1hm00014slt3i2j42p4",
+   "section": "Integration",
+   "title": "Integration by substitution, Lecture 7",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 24,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22i1hm00014slt3i2j42p4",
+   "section": "Integration",
+   "title": "Integration by parts, Lecture 1",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 14,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22irab00024sltm066hmti",
+   "section": "Differentiation",
+   "title": "Differentiation of inverse trigonometric functions, Lecture 2",
+   "kind": "LECTURE",
+   "youtubeId": "GB7LxWV5wUw",
+   "durationMin": 30,
+   "isFree": true
+  },
+  {
+   "offeringId": "cmx22irab00024sltm066hmti",
+   "section": "Differentiation",
+   "title": "Differentiation of implicit functions, Lecture 1",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 44,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22irab00024sltm066hmti",
+   "section": "Differentiation",
+   "title": "Differentiation of implicit functions, Lecture 2",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 32,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22irab00024sltm066hmti",
+   "section": "Differentiation",
+   "title": "Differentiation of exponential and logarithmic functions, Lecture 1",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 29,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22irab00024sltm066hmti",
+   "section": "Differentiation",
+   "title": "Differentiation of exponential and logarithmic functions, Lecture 2",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 37,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22irab00024sltm066hmti",
+   "section": "Differentiation",
+   "title": "Differentiation of parametric equations",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 31,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22irab00024sltm066hmti",
+   "section": "Differentiation",
+   "title": "Second order derivatives, Lecture 1",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 29,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22iyxn00034sltpazeo5oc",
+   "section": "Mean Value Theorems",
+   "title": "Rolle's theorem",
+   "kind": "LECTURE",
+   "youtubeId": "WGHraUnocUo",
+   "durationMin": 28,
+   "isFree": true
+  },
+  {
+   "offeringId": "cmx22iyxn00034sltpazeo5oc",
+   "section": "Mean Value Theorems",
+   "title": "Lagrange mean value theorem (LMVT)",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 15,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22iyxn00034sltpazeo5oc",
+   "section": "Application of Derivatives",
+   "title": "Rate of change of quantities, Lecture 1",
+   "kind": "LECTURE",
+   "youtubeId": "RxXwu-LEY78",
+   "durationMin": 43,
+   "isFree": true
+  },
+  {
+   "offeringId": "cmx22iyxn00034sltpazeo5oc",
+   "section": "Application of Derivatives",
+   "title": "Rate of change of quantities, Lecture 2",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 35,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22iyxn00034sltpazeo5oc",
+   "section": "Application of Derivatives",
+   "title": "Increasing and decreasing functions",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 23,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22iyxn00034sltpazeo5oc",
+   "section": "Application of Derivatives",
+   "title": "Tangent and normal, Lecture 1",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 42,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22iyxn00034sltpazeo5oc",
+   "section": "Application of Derivatives",
+   "title": "Tangent and normal, Lecture 2",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 56,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22iyxn00034sltpazeo5oc",
+   "section": "Application of Derivatives",
+   "title": "Approximation",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 29,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22iyxn00034sltpazeo5oc",
+   "section": "Application of Derivatives",
+   "title": "Maxima and minima, Lecture 1",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 33,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22iyxn00034sltpazeo5oc",
+   "section": "Application of Derivatives",
+   "title": "Maxima and minima, Lecture 2",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 29,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22iyxn00034sltpazeo5oc",
+   "section": "Application of Derivatives",
+   "title": "Maxima and minima, Lecture 3",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 15,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22j9uf00044slt4fct1x37",
+   "section": "Integration",
+   "title": "Introduction to integration, Lecture 1",
+   "kind": "LECTURE",
+   "youtubeId": "HzAgb3pzW8Y",
+   "durationMin": 51,
+   "isFree": true
+  },
+  {
+   "offeringId": "cmx22j9uf00044slt4fct1x37",
+   "section": "Integration",
+   "title": "Integration by transformation",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 41,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22j9uf00044slt4fct1x37",
+   "section": "Integration",
+   "title": "Integration by substitution, Lecture 1",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 26,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22j9uf00044slt4fct1x37",
+   "section": "Integration",
+   "title": "Integration by substitution, Lecture 2",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 26,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22j9uf00044slt4fct1x37",
+   "section": "Integration",
+   "title": "Integration by substitution, Lecture 3",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 27,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22j9uf00044slt4fct1x37",
+   "section": "Integration",
+   "title": "Integration by substitution, Lecture 4",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 29,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22j9uf00044slt4fct1x37",
+   "section": "Integration",
+   "title": "Integration by substitution, Lecture 5",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 10,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22j9uf00044slt4fct1x37",
+   "section": "Integration",
+   "title": "Integration by substitution, Lecture 6",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 15,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22j9uf00044slt4fct1x37",
+   "section": "Integration",
+   "title": "Integration by substitution, Lecture 7",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 24,
+   "isFree": false
+  },
+  {
+   "offeringId": "cmx22j9uf00044slt4fct1x37",
+   "section": "Integration",
+   "title": "Integration by parts, Lecture 1",
+   "kind": "LECTURE",
+   "youtubeId": null,
+   "durationMin": 14,
+   "isFree": false
+  }
+ ],
+ "tests": {
+  "cmx1r1mbt0000zglt7v5omeua": 1,
+  "cmx1r1nwa0001zglt35d8dcn5": 6,
+  "cmx22h3vc00004sltycud2yh2": 8,
+  "cmx22i1hm00014slt3i2j42p4": 6,
+  "cmx22irab00024sltm066hmti": 1,
+  "cmx22iyxn00034sltpazeo5oc": 2,
+  "cmx22j9uf00044slt4fct1x37": 1
+ }
+}
