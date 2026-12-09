@@ -1,0 +1,41 @@
+.com-form { display: grid; gap: 16px; }
+.com-form p { margin: 0; }
+.com-form__field { display: grid; gap: 6px; }
+.com-form label { font-weight: 600; color: var(--com-navy, #14213d); }
+.com-form label span { font-weight: 400; color: var(--com-muted, #5e665f); }
+
+.com-form input,
+.com-form select,
+.com-form textarea {
+	width: 100%;
+	padding: 12px 14px;
+	border: 1px solid var(--com-border, #e1dfd3);
+	border-radius: 10px;
+	background: #fff;
+	color: var(--com-ink, #1c231f);
+	font: inherit;
+}
+.com-form input:focus,
+.com-form select:focus,
+.com-form textarea:focus { outline: 2px solid var(--com-amber, #f59e0b); outline-offset: 1px; border-color: transparent; }
+
+.com-form__submit {
+	justify-self: start;
+	padding: 14px 26px;
+	border: 0;
+	border-radius: 10px;
+	background: var(--com-amber, #f59e0b);
+	color: var(--com-navy, #14213d);
+	font: inherit;
+	font-weight: 600;
+	cursor: pointer;
+	transition: background .2s ease-out;
+}
+.com-form__submit:hover, .com-form__submit:focus { background: var(--com-amber-light, #fbbf24); color: var(--com-navy, #14213d); }
+
+.com-form__notice { padding: 12px 14px; border-radius: 10px; font-weight: 500; }
+.com-form__notice--ok { background: #e8f5ee; color: #1b6b3f; }
+.com-form__notice--error { background: #fbeceb; color: #9c342c; }
+
+/* Honeypot: hidden from people, still filled in by simple bots. */
+.com-form__trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
