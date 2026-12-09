@@ -1,0 +1,171 @@
+/*
+Theme Name:  Concept of Mathematics
+Description: Child theme of Hello Elementor for the Concept of Mathematics coaching: brand colours, fonts, header and footer.
+Author:      Saurabh Kumar Mishra
+Template:    hello-elementor
+Version:     1.3.0
+Requires PHP: 8.1
+Text Domain: com
+*/
+
+:root {
+	--com-navy: #14213d;
+	--com-navy-deep: #0b1529;
+	--com-amber: #f59e0b;
+	--com-amber-light: #fbbf24;
+	--com-ink: #1c231f;
+	--com-muted: #5e665f;
+	--com-bg: #fafaf7;
+	--com-border: #e1dfd3;
+	--com-font: "Mukta", system-ui, sans-serif;
+	--com-font-brand: "Outfit", var(--com-font);
+	--com-radius: 10px;
+}
+
+html { scroll-padding-top: 96px; } /* #anchors land below the sticky header */
+
+body {
+	background: var(--com-bg);
+	color: var(--com-ink);
+	font-family: var(--com-font);
+	font-size: 17px;
+	line-height: 1.6;
+}
+
+h1, h2, h3, h4 { color: var(--com-navy); font-weight: 700; line-height: 1.25; }
+a { color: var(--com-navy); }
+a:hover, a:focus { color: var(--com-amber); }
+
+.com-container { max-width: 1248px; margin: 0 auto; padding-inline: 24px; } /* 1200px of content, same as Elementor */
+
+.com-button {
+	display: inline-block;
+	padding: 10px 20px;
+	border-radius: var(--com-radius);
+	background: var(--com-navy);
+	color: #fff;
+	font-weight: 600;
+	text-decoration: none;
+	transition: background .2s ease-out;
+}
+.com-button:hover, .com-button:focus { background: var(--com-navy-deep); color: var(--com-amber-light); }
+.com-button--amber { background: var(--com-amber); color: var(--com-navy); padding: 14px 26px; }
+.com-button--amber:hover, .com-button--amber:focus { background: var(--com-amber-light); color: var(--com-navy); }
+
+.com-eyebrow { margin: 0 0 10px; color: #a8741a; font-size: 13px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
+.com-eyebrow a { color: inherit; text-decoration: none; }
+.com-eyebrow a:hover { color: var(--com-navy); }
+.com-facts { margin: 0; color: var(--com-muted); font-weight: 500; }
+
+/* PHP-template pages (courses): same rhythm as the Elementor pages */
+.com-main { padding-top: 72px; }
+.com-page-head { max-width: 760px; margin-bottom: 48px; }
+.com-page-head h1 { margin: 0 0 14px; font-size: 46px; }
+.com-page-head > p:last-child { margin: 0; font-size: 19px; }
+.com-section + .com-section { margin-top: 64px; }
+.com-section__head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; margin-bottom: 24px; }
+.com-section__head h2 { margin: 0; font-size: 30px; }
+.com-section__head p { margin: 0; color: var(--com-muted); }
+
+/* Single course */
+.com-course__lead { margin: 0 0 10px !important; font-size: 20px !important; }
+.com-course__layout { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 48px; align-items: start; }
+.com-course__video { margin: 0 0 40px; }
+.com-course__video figcaption { margin-top: 10px; color: var(--com-muted); font-size: 15px; }
+.com-course__body > :first-child { margin-top: 0; }
+.com-course__body h2 { margin: 40px 0 14px; font-size: 26px; }
+.com-course__body h3 { margin: 26px 0 8px; font-size: 19px; }
+.com-course__body ul { margin: 0; padding-left: 20px; }
+.com-course__body li { margin-bottom: 6px; }
+.com-course__body li::marker { color: var(--com-amber); }
+.com-course__buy { position: sticky; top: 96px; display: grid; gap: 14px; padding: 28px; border: 1px solid var(--com-border); border-radius: 16px; background: #fff; box-shadow: 0 12px 32px rgba(20, 33, 61, .08); }
+.com-course__buy p { margin: 0; }
+.com-course__price { color: var(--com-navy); font-size: 36px; font-weight: 700; line-height: 1; }
+.com-course__access { color: var(--com-muted); }
+.com-course__app { padding-top: 14px; border-top: 1px solid var(--com-border); font-size: 15px; }
+.com-course__enquire { font-weight: 600; text-decoration: none; }
+.com-course__buy-now { width: 100%; text-align: center; }
+
+/* Google Play badge */
+.com-play { display: inline-block; line-height: 0; }
+.com-play__img { width: 170px; height: auto; border-radius: 8px; }
+.com-play:hover .com-play__img { box-shadow: 0 0 0 3px var(--com-amber); }
+
+/* Brand: monogram tile + Delta wordmark (same drawing as the app) */
+.com-brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--com-navy); }
+.com-brand__tile { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 11px; background: var(--com-navy); color: #fff; flex: none; }
+.com-monogram { width: 38px; height: 38px; }
+.com-monogram__c { fill: none; stroke: currentColor; stroke-width: 58; }
+.com-monogram__m { fill: currentColor; }
+.com-monogram__d { fill: var(--com-amber); stroke: var(--com-amber); stroke-width: 10; stroke-linejoin: round; }
+
+.com-wordmark { display: flex; flex-direction: column; align-items: center; font-family: var(--com-font-brand); line-height: 1; }
+.com-wordmark__top { font-size: 8px; font-weight: 700; letter-spacing: .42em; padding-left: .42em; text-transform: uppercase; margin-bottom: 4px; }
+.com-wordmark__main { display: flex; align-items: baseline; font-size: 20px; font-weight: 800; letter-spacing: .04em; }
+.com-delta { width: .72em; height: .72em; margin: 0 .02em; }
+.com-delta path { fill: none; stroke: var(--com-amber); stroke-width: 15; stroke-linejoin: round; }
+
+/* Header */
+.com-header { position: sticky; top: 0; z-index: 50; background: rgba(250, 250, 247, .92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--com-border); }
+.com-header__inner { display: flex; align-items: center; gap: 32px; min-height: 72px; }
+.com-brand { margin-right: auto; }
+.com-nav ul { display: flex; gap: 28px; margin: 0; padding: 0; list-style: none; }
+.com-nav a { font-weight: 500; text-decoration: none; }
+.com-nav :is(.current-menu-item, .current-menu-ancestor) > a { color: var(--com-amber); }
+
+/* WooCommerce pages (rendered by Hello's page.php): same container, type and buttons as the rest of the site */
+body:is(.woocommerce-checkout, .woocommerce-cart, .woocommerce-account) .site-main { max-width: 1248px; margin-inline: auto; padding: 72px 24px 0; }
+body:is(.woocommerce-checkout, .woocommerce-cart, .woocommerce-account) .entry-title { margin: 0 0 32px; font-size: 46px; }
+.wc-block-components-button:not(.is-link) { border: 0; border-radius: var(--com-radius); background: var(--com-amber); color: var(--com-navy); font-weight: 600; }
+.wc-block-components-button:not(.is-link):hover, .wc-block-components-button:not(.is-link):focus { background: var(--com-amber-light); color: var(--com-navy); }
+.wc-block-components-text-input input, .wc-blocks-components-select .wc-blocks-components-select__select { border-color: var(--com-border); border-radius: var(--com-radius); }
+.wc-block-components-radio-control-accordion-option, .wc-block-checkout__sidebar .wc-block-components-totals-wrapper, .wp-block-woocommerce-checkout-order-summary-block { border-color: var(--com-border); }
+.wp-block-woocommerce-checkout-order-summary-block { border-radius: 14px; background: #fff; }
+
+/* Footer */
+.com-footer { margin-top: 96px; background: var(--com-navy); color: rgba(255, 255, 255, .72); font-size: 15px; }
+.com-footer a { color: #fff; text-decoration: none; }
+.com-footer a:hover, .com-footer a:focus { color: var(--com-amber-light); }
+.com-footer__top { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 48px; padding-top: 64px; padding-bottom: 48px; }
+.com-footer__brand { display: grid; gap: 18px; align-content: start; justify-items: start; }
+.com-footer__brand p { max-width: 34ch; margin: 0; }
+.com-footer .com-brand { margin: 0; color: #fff; }
+.com-footer .com-brand__tile { background: #fff; color: var(--com-navy); }
+.com-footer__title { margin: 0 0 14px; color: var(--com-amber-light); font-size: 12.5px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
+.com-footer address { margin-bottom: 12px; font-style: normal; }
+.com-footer ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+.com-footer__youtube { margin: 14px 0 0; }
+.com-footer__bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; padding: 22px 0 28px; border-top: 1px solid rgba(255, 255, 255, .12); font-size: 13.5px; }
+.com-footer__bottom p { margin: 0; }
+.com-footer__bottom ul { display: flex; flex-wrap: wrap; gap: 8px 22px; }
+.com-footer__bottom a { color: rgba(255, 255, 255, .72); }
+
+@media (max-width: 1024px) {
+	.com-footer__top { grid-template-columns: 1fr 1fr; }
+	.com-footer__brand { grid-column: 1 / -1; }
+}
+
+@media (max-width: 768px) {
+	.com-header__inner { flex-wrap: wrap; gap: 12px; padding-top: 12px; padding-bottom: 12px; }
+	.com-nav { order: 3; width: 100%; overflow-x: auto; }
+	.com-nav ul { gap: 20px; white-space: nowrap; }
+	.com-container { padding-inline: 16px; }
+	.com-brand { gap: 10px; }
+	.com-brand__tile { width: 40px; height: 40px; }
+	.com-monogram { width: 34px; height: 34px; }
+	.com-wordmark__main { font-size: 17px; }
+	.com-header .com-button { padding: 8px 14px; font-size: 15px; }
+	.com-footer__top { grid-template-columns: 1fr 1fr; gap: 36px 24px; padding-top: 48px; }
+	.com-footer__brand { grid-column: 1 / -1; }
+	.com-main { padding-top: 48px; }
+	.com-page-head h1 { font-size: 32px; }
+	body:is(.woocommerce-checkout, .woocommerce-cart, .woocommerce-account) .site-main { padding: 48px 16px 0; }
+	body:is(.woocommerce-checkout, .woocommerce-cart, .woocommerce-account) .entry-title { font-size: 32px; }
+	.com-section__head h2 { font-size: 24px; }
+	.com-course__layout { grid-template-columns: 1fr; gap: 32px; }
+	.com-course__buy { position: static; padding: 24px 20px; }
+	.com-course__main { display: contents; }
+	.com-course__video { order: 1; margin: 0; }
+	.com-course__buy { order: 2; }
+	.com-course__body { order: 3; }
+}
