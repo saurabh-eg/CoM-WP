@@ -71,19 +71,27 @@ add_action( 'template_redirect', function () {
 	}
 } );
 
-// "Buy now" on the course page: add to cart and go straight to checkout.
+// "Buy now" on the course page: add to cart and go straight to checkout. The link is the same for
+// every visitor (course pages are page-cached), so the cart is checked when it's clicked, not here.
 add_action( 'com_course_buy_buttons', function ( int $course_id ) {
 	$product = course_product( $course_id );
 	if ( ! $product || ! $product->is_purchasable() ) {
 		return;
 	}
-	$cart = WC()->cart;
-	$url  = $cart && $cart->find_product_in_cart( $cart->generate_cart_id( $product->get_id() ) )
-		? wc_get_checkout_url()
-		: add_query_arg( 'add-to-cart', $product->get_id(), get_permalink( $course_id ) );
-
+	$url = add_query_arg( 'add-to-cart', $product->get_id(), get_permalink( $course_id ) );
 	printf( '<a class="com-button com-button--amber com-course__buy-now" href="%s" rel="nofollow">%s</a>', esc_url( $url ), esc_html__( 'Buy now', 'com-core' ) );
 } );
+
+// Already in the cart: go to checkout instead of WooCommerce's "You cannot add another" error.
+// Runs after the cart loads from the session (wp_loaded 10) and before add-to-cart (wp_loaded 20).
+add_action( 'wp_loaded', function () {
+	$product_id = absint( $_GET['add-to-cart'] ?? 0 ); // phpcs:ignore WordPress.Security.NonceVerification -- same as WooCommerce's own add-to-cart links
+	$cart       = WC()->cart;
+	if ( $product_id && $cart && product_course( $product_id ) && $cart->find_product_in_cart( $cart->generate_cart_id( $product_id ) ) ) {
+		wp_safe_redirect( wc_get_checkout_url() );
+		exit;
+	}
+}, 15 );
 
 add_filter( 'woocommerce_add_to_cart_redirect', function ( $url, $product ) {
 	return $product instanceof \WC_Product && product_course( $product->get_id() ) ? wc_get_checkout_url() : $url;

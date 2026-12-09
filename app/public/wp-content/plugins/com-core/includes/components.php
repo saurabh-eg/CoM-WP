@@ -23,7 +23,12 @@ function get_courses( string $kind = '', int $number = -1 ): array {
 	return get_posts( $args );
 }
 
-function render_course_card( \WP_Post $course ): string {
+/** Above-the-fold images load first (they decide LCP); the rest wait until scrolled near. */
+function image_loading( bool $priority ): array {
+	return $priority ? [ 'loading' => 'eager', 'fetchpriority' => 'high' ] : [ 'loading' => 'lazy' ];
+}
+
+function render_course_card( \WP_Post $course, bool $priority = false ): string {
 	wp_enqueue_style( 'com-components' );
 	$id    = $course->ID;
 	$level = course_level( $id );
@@ -34,7 +39,7 @@ function render_course_card( \WP_Post $course ): string {
 	?>
 	<article class="com-card">
 		<?php if ( has_post_thumbnail( $id ) ) : ?>
-			<div class="com-card__media"><?php echo get_the_post_thumbnail( $id, 'medium_large', [ 'loading' => 'lazy', 'sizes' => '(max-width: 768px) 100vw, 400px' ] ); ?></div>
+			<div class="com-card__media"><?php echo get_the_post_thumbnail( $id, 'medium_large', [ 'sizes' => '(max-width: 768px) 100vw, 400px', ...image_loading( $priority ) ] ); ?></div>
 		<?php endif; ?>
 		<div class="com-card__body">
 			<?php if ( $label ) : ?>
@@ -57,18 +62,20 @@ function render_course_card( \WP_Post $course ): string {
 	return ob_get_clean();
 }
 
-function render_course_grid( array $courses ): string {
+/** $priority: how many of the first cards are above the fold. */
+function render_course_grid( array $courses, int $priority = 0 ): string {
 	if ( ! $courses ) {
 		return '<p>' . esc_html__( 'New batches are announced soon.', 'com-core' ) . '</p>';
 	}
-	return '<div class="com-cards">' . implode( '', array_map( __NAMESPACE__ . '\render_course_card', $courses ) ) . '</div>';
+	$cards = array_map( fn( \WP_Post $course, int $i ) => render_course_card( $course, $i < $priority ), $courses, array_keys( $courses ) );
+	return '<div class="com-cards">' . implode( '', $cards ) . '</div>';
 }
 
 /**
  * A YouTube "facade": our own poster image and a play button. The real player (an iframe of
  * about 1 MB of YouTube scripts) loads only when someone clicks, which keeps the page fast.
  */
-function render_video( string $video_id, string $title, int $poster_id = 0 ): string {
+function render_video( string $video_id, string $title, int $poster_id = 0, bool $priority = false ): string {
 	if ( ! preg_match( '/^[A-Za-z0-9_-]{11}$/', $video_id ) ) {
 		return '';
 	}
@@ -76,8 +83,8 @@ function render_video( string $video_id, string $title, int $poster_id = 0 ): st
 	wp_enqueue_script( 'com-video' );
 
 	$poster = $poster_id
-		? wp_get_attachment_image( $poster_id, 'medium_large', false, [ 'loading' => 'lazy', 'alt' => '' ] )
-		: sprintf( '<img src="https://i.ytimg.com/vi/%s/hqdefault.jpg" alt="" loading="lazy">', esc_attr( $video_id ) );
+		? wp_get_attachment_image( $poster_id, 'medium_large', false, [ 'alt' => '', ...image_loading( $priority ) ] )
+		: sprintf( '<img src="https://i.ytimg.com/vi/%s/hqdefault.jpg" alt="" loading="%s">', esc_attr( $video_id ), $priority ? 'eager' : 'lazy' );
 
 	return sprintf(
 		'<div class="com-video"><button type="button" class="com-video__play" data-video="%1$s" data-title="%2$s" aria-label="%3$s">%4$s<span class="com-video__icon" aria-hidden="true"></span></button></div>',

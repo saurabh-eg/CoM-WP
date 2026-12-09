@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Concept of Mathematics Core
  * Description:       Courses (custom post type), selling them with WooCommerce, and the enquiry form for the Concept of Mathematics website.
- * Version:           1.3.0
+ * Version:           1.4.0
  * Requires at least: 6.5
  * Requires PHP:      8.1
  * Author:            Saurabh Kumar Mishra
@@ -13,13 +13,14 @@ namespace ComCore;
 
 defined( 'ABSPATH' ) || exit;
 
-const VERSION    = '1.3.0';
+const VERSION    = '1.4.0';
 const DB_VERSION = '1';
 const FILE       = __FILE__;
 
 require __DIR__ . '/includes/courses.php';
 require __DIR__ . '/includes/components.php';
 require __DIR__ . '/includes/enquiries.php';
+require __DIR__ . '/includes/performance.php';
 
 if ( is_admin() ) {
 	require __DIR__ . '/includes/admin-enquiries.php';
