@@ -1,0 +1,21 @@
+# Track only our own work. WordPress core, third-party plugins, uploads and
+# LocalWP's machinery are reinstalled, not versioned. wp-config.php holds secrets.
+/conf/
+/logs/
+/app/*
+!/app/public/
+/app/public/*
+!/app/public/wp-content/
+/app/public/wp-content/*
+!/app/public/wp-content/themes/
+/app/public/wp-content/themes/*
+!/app/public/wp-content/themes/com-theme/
+!/app/public/wp-content/plugins/
+/app/public/wp-content/plugins/*
+!/app/public/wp-content/plugins/com-core/
+!/app/public/wp-content/mu-plugins/
+
+/reports/*.html
+__pycache__/
+.DS_Store
+Thumbs.db
