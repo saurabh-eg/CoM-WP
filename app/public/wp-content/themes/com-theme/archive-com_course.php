@@ -27,14 +27,14 @@ $groups  = [
 		<?php if ( ! function_exists( 'ComCore\render_course_grid' ) ) : ?>
 			<p><?php esc_html_e( 'Courses are unavailable right now.', 'com' ); ?></p>
 		<?php else : ?>
-			<?php foreach ( $groups as [ $title, $intro, $items ] ) : ?>
+			<?php foreach ( $groups as $i => [ $title, $intro, $items ] ) : ?>
 				<?php if ( $items ) : ?>
 					<section class="com-section">
 						<div class="com-section__head">
 							<h2><?php echo esc_html( $title ); ?></h2>
 							<p><?php echo esc_html( $intro ); ?></p>
 						</div>
-						<?php echo ComCore\render_course_grid( $items ); // escaped inside ?>
+						<?php echo ComCore\render_course_grid( $items, 0 === $i ? 3 : 0 ); // first row is above the fold; escaped inside ?>
 					</section>
 				<?php endif; ?>
 			<?php endforeach; ?>

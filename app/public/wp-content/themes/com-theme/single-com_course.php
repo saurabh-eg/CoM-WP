@@ -39,7 +39,7 @@ while ( have_posts() ) :
 				<div class="com-course__main">
 					<?php if ( $meta( 'demo' ) ) : ?>
 						<figure class="com-course__video">
-							<?php echo ComCore\render_video( $meta( 'demo' ), $meta( 'demo_title' ) ?: get_the_title(), (int) get_post_thumbnail_id() ); // escaped inside ?>
+							<?php echo ComCore\render_video( $meta( 'demo' ), $meta( 'demo_title' ) ?: get_the_title(), (int) get_post_thumbnail_id(), true ); // above the fold: loads first; escaped inside ?>
 							<figcaption><strong><?php esc_html_e( 'Free lecture:', 'com' ); ?></strong> <?php echo esc_html( $meta( 'demo_title' ) ); ?></figcaption>
 						</figure>
 					<?php endif; ?>
