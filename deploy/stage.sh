@@ -1,9 +1,9 @@
 #!/bin/sh
 # Assembles the Railway build folder outside the repo: our theme and plugin, uploads, the database.
 # Third-party plugins are downloaded by the Dockerfile at pinned versions.
-# Usage: sh deploy/stage.sh <out-dir> <railway-host>   e.g. wordpress-production-1234.up.railway.app
+# Usage: sh deploy/stage.sh <out-dir> <public-host>   e.g. com.techfieldsolution.com
 set -eu
-OUT=$1; HOST=$2
+OUT=$1; PUBLIC_HOST=$2
 ROOT=$(cd "$(dirname "$0")/.." && pwd)
 SITE="$ROOT/app/public"
 WP="${WP_CLI:-wp}"
@@ -18,6 +18,6 @@ cp "$ROOT/deploy/Dockerfile" "$ROOT/deploy/import.php" "$ROOT/deploy/start.sh" "
 cp "$ROOT/setup/step8-performance.php" "$OUT/setup/"
 printf '{"build":{"builder":"DOCKERFILE","dockerfilePath":"Dockerfile"}}\n' > "$OUT/railway.json"
 
-# Database with the local host name replaced (serialization-safe); start.sh fixes the scheme on the server.
-$WP search-replace 'concept-of-mathematics.local' "$HOST" --all-tables-with-prefix --export="$OUT/site.sql" --quiet
+# Database with the local host name replaced (serialization-safe); start.sh enforces HTTPS.
+$WP search-replace 'concept-of-mathematics.local' "$PUBLIC_HOST" --all-tables-with-prefix --export="$OUT/site.sql" --quiet
 echo "Staged $(du -sh "$OUT" | cut -f1) in $OUT"

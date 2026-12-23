@@ -43,18 +43,18 @@ Images are looked up by title, so import `assets-src/web/*` into the media libra
 | File | What it does |
 |---|---|
 | `Dockerfile` | Official `wordpress` image, the same plugin and theme versions as local, gzip and expiry modules, 256 MB PHP. |
-| `stage.sh` | Builds the upload folder outside the repo: our theme and plugin, uploads, and a database export with the local host name swapped for the Railway one. |
+| `stage.sh` | Builds the upload folder outside the repo: our theme and plugin, uploads, and a database export with the local host name swapped for the public domain. |
 | `import.php` | Loads the database on first boot, with PHP's mysqli (no MySQL client in the image). |
-| `start.sh` | Waits for MySQL, imports, switches URLs to https, applies the admin password, rebuilds the page cache config, starts Apache. |
+| `start.sh` | Waits for MySQL, imports, sets the HTTPS public URL, preserves the intentional noindex setting, applies the admin password, rebuilds the page cache config, starts Apache. |
 
 ```sh
 railway add --database mysql
 railway add --service wordpress   # variables below
 railway domain --service wordpress
-WP_CLI="wp" sh deploy/stage.sh ../railway-build <railway-host>
+WP_CLI="wp" sh deploy/stage.sh ../railway-build com.techfieldsolution.com
 cd ../railway-build && railway up --service wordpress
 ```
 
-Variables on the `wordpress` service: `WORDPRESS_DB_HOST=${{MySQL.MYSQLHOST}}:${{MySQL.MYSQLPORT}}`, `WORDPRESS_DB_USER`, `WORDPRESS_DB_PASSWORD` and `WORDPRESS_DB_NAME` from the MySQL service, `WORDPRESS_TABLE_PREFIX=wp_`, `PORT=80`, `WORDPRESS_CONFIG_EXTRA=define('WP_CACHE', true); define('DISALLOW_FILE_EDIT', true);`, the eight `WORDPRESS_*_KEY` / `*_SALT` values, and `COM_ADMIN_PASSWORD`.
+Variables on the `wordpress` service: `WORDPRESS_DB_HOST=${{MySQL.MYSQLHOST}}:${{MySQL.MYSQLPORT}}`, `WORDPRESS_DB_USER`, `WORDPRESS_DB_PASSWORD` and `WORDPRESS_DB_NAME` from the MySQL service, `WORDPRESS_TABLE_PREFIX=wp_`, `COM_PUBLIC_DOMAIN=com.techfieldsolution.com`, `PORT=80`, `WORDPRESS_CONFIG_EXTRA=define('WP_CACHE', true); define('DISALLOW_FILE_EDIT', true);`, the eight `WORDPRESS_*_KEY` / `*_SALT` values, and `COM_ADMIN_PASSWORD`. Startup rewrites prior Railway-host URLs and sets WordPress's `home` and `siteurl` to the HTTPS public domain.
 
 The deployed copy is a demo: it is set to noindex, it can't send email (enquiries are still saved in the admin), and files uploaded in its admin are lost on the next deploy. Make content changes locally and deploy again; the database is only imported into an empty MySQL.

@@ -56,6 +56,7 @@ $courses = function_exists( 'ComCore\get_courses' ) ? ComCore\get_courses( 'cour
 				<li><a href="<?php echo esc_url( $c['terms'] ); ?>"><?php esc_html_e( 'Terms', 'com' ); ?></a></li>
 				<li><a href="<?php echo esc_url( $c['deletion'] ); ?>"><?php esc_html_e( 'Delete your account', 'com' ); ?></a></li>
 			</ul>
+			<p class="com-footer__credit"><?php esc_html_e( 'Powered by', 'com' ); ?> <a href="https://www.techfieldsolution.com">Tech Field Solution</a></p>
 		</div>
 	</div>
 </footer>
